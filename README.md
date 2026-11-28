@@ -2,25 +2,27 @@
 
 FiberQuant provides reference-fiber information retrieval, regular-expression
 feature coding, PCA/MCA analysis, and two-level assisted identification for
-traditional handmade-paper fibers. This directory contains the desktop software,
-its source code, and the separate scripts used for the paper analyses.
+traditional handmade-paper fibers. The source repository contains the desktop application source and the separate
+scripts used for the paper analyses. The Windows executable is provided separately
+as a Release asset.
 
 ## Contents
 
 | Directory | Contents |
 | --- | --- |
-| `01 软件` | Windows executable. For GitHub distribution, provide it as a Release asset. |
+| [Software download (Releases)](https://github.com/VincentLee1221/FiberQuant/releases/tag/v8-2026-11-28) | Windows executable and SHA-256 checksum. |
 | `02 软件源码` | Desktop application source, image resources, dependency lists, and build configuration. |
 | `03 论文分析代码` | Quantification, PCA, corrected/uncorrected MCA scripts, input workbooks, and a portable runner. |
 
-The Chinese directory names mean **software**, **software source**, and
-**paper analysis code**, respectively. Keep the resource directories alongside
+The Chinese source directory names mean **software source** and **paper analysis
+code**, respectively. Keep the resource directories alongside
 their source files. No visitor history or personal runtime records are included.
 
 ## Desktop application
 
-Download `FiberQuant.exe` from the repository's Releases once a release has been
-published. The executable was built for 64-bit Windows; Python is not required.
+Download [FiberQuant.exe](https://github.com/VincentLee1221/FiberQuant/releases/download/v8-2026-11-28/FiberQuant.exe)
+from the [paper-version Release](https://github.com/VincentLee1221/FiberQuant/releases/tag/v8-2026-11-28).
+The executable was built for 64-bit Windows; Python is not required.
 The current local build was checked on Windows 11. Other operating systems have
 not been validated for the executable.
 
