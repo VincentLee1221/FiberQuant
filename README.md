@@ -1,5 +1,7 @@
 # FiberQuant
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24630085.svg)](https://doi.org/10.5281/zenodo.24630085)
+
 FiberQuant provides reference-fiber information retrieval, regular-expression
 feature coding, PCA/MCA analysis, and two-level assisted identification for
 traditional handmade-paper fibers. The source repository contains the desktop application source and the separate
@@ -76,8 +78,25 @@ Reference descriptions and micrographs derive from Yi (2022), *Microscopic Atlas
 of Plant Fibers of Ancient Chinese Paper and Traditional Handmade Paper*.
 The author has confirmed permission to publish the included reference photographs
 and descriptions with this project. Third-party materials retain their applicable
-rights. A software/data license has not yet been selected; public availability
-does not grant additional rights to redistribute third-party content.
+rights. Copyright (C) 2026 Linfeng Li. All rights reserved. Public availability does
+not grant additional permission to modify or redistribute the software, code,
+data, photographs, or descriptions.
 
-A paper-version DOI and final software citation will be added after a versioned
-archive is published. No DOI or public availability is claimed by this local file.
+## Versioned archive and citation
+
+The source code, reference resources, paper-analysis scripts, and Windows
+executable for **v8-2026-11-28** are archived in
+[Zenodo](https://doi.org/10.5281/zenodo.24630085).
+The source archive corresponds to release commit
+`166a3ce72af86187cb44329c5bde0be95430d338`; later README and citation updates do
+not change the archived software or numerical results.
+
+Please cite the specific archived version used:
+
+> Li, L. (2026). *FiberQuant: Software and analysis code for handmade-paper fiber characterization and two-level assisted identification* (Version v8-2026-11-28) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24630085
+
+Software author: Linfeng Li. Acknowledgments: Xiaohui Yi, Yiming Yang, and Bin Han.
+
+The DOI for all archived versions is
+[10.5281/zenodo.24630084](https://doi.org/10.5281/zenodo.24630084).
+Use the version DOI above when reproducing the paper's materials.

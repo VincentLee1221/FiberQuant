@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use FiberQuant, please cite the archived software version."
+type: software
+title: "FiberQuant: Software and analysis code for handmade-paper fiber characterization and two-level assisted identification"
+authors:
+  - family-names: "Li"
+    given-names: "Linfeng"
+    affiliation: "Department of Archaeology and Anthropology, School of Humanities, University of Chinese Academy of Sciences"
+version: "v8-2026-11-28"
+date-released: 2026-11-28
+doi: 10.5281/zenodo.24630085
+url: "https://github.com/VincentLee1221/FiberQuant"
+repository-code: "https://github.com/VincentLee1221/FiberQuant"
