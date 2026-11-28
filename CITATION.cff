@@ -6,8 +6,8 @@ authors:
   - family-names: "Li"
     given-names: "Linfeng"
     affiliation: "Department of Archaeology and Anthropology, School of Humanities, University of Chinese Academy of Sciences"
-version: "v8-2026-11-28"
+version: "v8-2026-11-28-en"
 date-released: 2026-11-28
-doi: 10.5281/zenodo.24630085
+doi: 10.5281/zenodo.24630709
 url: "https://github.com/VincentLee1221/FiberQuant"
 repository-code: "https://github.com/VincentLee1221/FiberQuant"

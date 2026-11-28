@@ -1,0 +1,34 @@
+fiber_name,scientific_name,source_name_zh,source_class_zh,image_file
+Ramie,Boehmeria nivea,苎麻,韧皮麻类,ramie.png
+Hemp,Cannabis sativa,大麻,韧皮麻类,hemp.png
+Flax,Linum usitatissimum,亚麻,韧皮麻类,flax.png
+Kenaf,Hibiscus cannabinus,大麻槿（红麻）,韧皮麻类,kenaf.png
+Jute,Corchorus capsularis,黄麻,韧皮麻类,jute.png
+Cotton Rose,Hibiscus mutabilis,木芙蓉,韧皮麻类,cotton_rose.png
+Paper Mulberry (Gou),Broussonetia papyrifera,构,桑檀皮类,paper_mulberry_gou.png
+Paper Mulberry (Chu),Broussonetia kazinoki,楮,桑檀皮类,paper_mulberry_chu.png
+Mulberry,Morus alba,桑,桑檀皮类,mulberry.png
+Pteroceltis,Pteroceltis tatarinowii,青檀,桑檀皮类,pteroceltis.png
+Edgeworthia chrysantha,Edgeworthia chrysantha,结香（三桠）,瑞香皮类,edgeworthia_chrysantha.png
+Yunnan Edgeworthia,Edgeworthia gardneri,滇结香,瑞香皮类,yunnan_edgeworthia.png
+Aquilaria sinensis,Aquilaria sinensis,土沉香,瑞香皮类,aquilaria_sinensis.png
+Wikstroemia delavayi,Wikstroemia delavayi,澜沧荛花,瑞香皮类,wikstroemia_delavayi.png
+Wikstroemia lanceolata,Wikstroemia lanceolata,披针叶荛花（菲律宾荛花）,瑞香皮类,wikstroemia_lanceolata.png
+Diplomorpha sikokiana,Wikstroemia sikokiana,雁皮（日本雁皮）,瑞香皮类,diplomorpha_sikokiana.png
+Daphne papyracea,Daphne papyracea,白瑞香（辣构）,瑞香皮类,daphne_papyracea.png
+Daphne longilobata,Daphne longilobata,长瓣瑞香,瑞香皮类,daphne_longilobata.png
+Stellera chamaejasme,Stellera chamaejasme,狼毒,瑞香皮类,stellera_chamaejasme.png
+Wisteria,Wisteria sinensis,紫藤,藤皮类,wisteria.png
+Kudzu,Pueraria montana,葛藤,藤皮类,kudzu.png
+Moso Bamboo,Phyllostachys edulis,毛竹,竹类,moso_bamboo.png
+Pleioblastus amarus,Pleioblastus amarus,苦竹,竹类,pleioblastus_amarus.png
+Bambusa emeiensis,Bambusa emeiensis,慈竹,竹类,bambusa_emeiensis.png
+Rice Straw,Oryza sativa,稻草,草类,rice_straw.png
+Wheat Straw,Triticum aestivum,麦草,草类,wheat_straw.png
+Eulaliopsis binata,Eulaliopsis binata,龙须草（拟金茅）,草类,eulaliopsis_binata.png
+Reed,Phragmites australis,芦苇,草类,reed.png
+Manila Hemp (Abaca),Musa textilis,蕉麻（马尼拉麻）,叶麻类和籽毛类,manila_hemp_abaca.png
+Pineapple Leaf,Ananas comosus,凤梨,叶麻类和籽毛类,pineapple_leaf.png
+Cotton,Gossypium sp.,棉,叶麻类和籽毛类,cotton.png
+Poplar,Populus sp.,杨木,木浆,poplar.png
+Eucalyptus,Eucalyptus sp.,桉木,木浆,eucalyptus.png

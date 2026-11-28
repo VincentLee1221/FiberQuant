@@ -1,35 +1,38 @@
 # FiberQuant
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24630085.svg)](https://doi.org/10.5281/zenodo.24630085)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24630709.svg)](https://doi.org/10.5281/zenodo.24630709)
 
-FiberQuant provides reference-fiber information retrieval, regular-expression
-feature coding, PCA/MCA analysis, and two-level assisted identification for
-traditional handmade-paper fibers. The source repository contains the desktop application source and the separate
-scripts used for the paper analyses. The Windows executable is provided separately
-as a Release asset.
+FiberQuant provides reference-fiber information retrieval, feature entry,
+two-level assisted identification, and result archiving for traditional
+handmade-paper fibers. This repository also contains the separate scripts and
+input data used for regular-expression quantification, PCA, and MCA in the paper.
 
-## Contents
+## Download the application
+
+Download [FiberQuant.exe](https://github.com/VincentLee1221/FiberQuant/releases/download/v8-2026-11-28-en/FiberQuant.exe)
+from the [English-distribution release](https://github.com/VincentLee1221/FiberQuant/releases/tag/v8-2026-11-28-en).
+The executable and source archive are also available from
+[Zenodo](https://doi.org/10.5281/zenodo.24630709).
+
+The application starts in **English**. The language button switches to Chinese.
+Python is not required for the executable. The build has been checked on
+64-bit Windows 11; other operating systems have not been validated for it.
+
+## Repository contents
 
 | Directory | Contents |
 | --- | --- |
-| [Software download (Releases)](https://github.com/VincentLee1221/FiberQuant/releases/tag/v8-2026-11-28) | Windows executable and SHA-256 checksum. |
-| `02 软件源码` | Desktop application source, image resources, dependency lists, and build configuration. |
-| `03 论文分析代码` | Quantification, PCA, corrected/uncorrected MCA scripts, input workbooks, and a portable runner. |
+| `02_Source` | Application source, English-named image resources, dependencies, launch and build scripts. |
+| `03_Analysis` | Quantification, PCA, corrected/uncorrected MCA, a portable runner, and input data. |
+| `03_Analysis/data` | English reading tables and preserved inputs for reproducing the coding and analyses. |
 
-The Chinese source directory names mean **software source** and **paper analysis
-code**, respectively. Keep the resource directories alongside
-their source files. No visitor history or personal runtime records are included.
+`01_Software` is the local executable directory. The executable is distributed as
+a Release asset rather than committed to Git. No personal history, test output,
+build cache, or manuscript is included in the public source archive.
 
-## Desktop application
+## Run the source
 
-Download [FiberQuant.exe](https://github.com/VincentLee1221/FiberQuant/releases/download/v8-2026-11-28/FiberQuant.exe)
-from the [paper-version Release](https://github.com/VincentLee1221/FiberQuant/releases/tag/v8-2026-11-28).
-The executable was built for 64-bit Windows; Python is not required.
-The current local build was checked on Windows 11. Other operating systems have
-not been validated for the executable.
-
-To run the source, install Python 3.12 with Tkinter and open a terminal in
-`02 软件源码`:
+Install Python 3.12 with Tkinter. In `02_Source`, run:
 
 ```powershell
 py -3.12 -m venv .venv
@@ -37,13 +40,22 @@ py -3.12 -m venv .venv
 .venv\Scripts\python.exe FiberQuant.py
 ```
 
-The window title and release filenames use **FiberQuant**. The underlying desktop
-version is V8, with a maintenance fix dated 2026-11-28 for Level-2 candidate fields
-in batch history Excel export. The fix does not change the numerical models.
+Keep `images`, `fiber_app.ico`, and `fiber_icon_256.png` beside the source.
+`run_source.cmd` launches it with the Python launcher. To build the Windows
+executable in an activated environment:
+
+```powershell
+python -m PyInstaller --noconfirm --distpath ../01_Software --workpath build_cache FiberQuant.spec
+```
+
+The source retains Chinese internal reference keys and optional Chinese interface
+strings for compatibility. Comments, docstrings, public filenames, and primary
+usage instructions are in English. These localization changes do not alter the
+feature codes, MCA models, or candidate-ranking calculations.
 
 ## Reproduce the paper analyses
 
-Open a terminal in `03 论文分析代码`:
+In `03_Analysis`, run:
 
 ```powershell
 py -3.12 -m venv .venv
@@ -51,52 +63,70 @@ py -3.12 -m venv .venv
 .venv\Scripts\python.exe run_analysis.py --step all
 ```
 
-The runner reads `输入数据` (input data) and writes `运行结果` (outputs). Use
-`--step quantification`, `pca`, `mca`, or `raw_mca` to run one part. Chinese labels
-require an available supported CJK font. The preserved individual scripts contain
-their original paths; use the runner for portable execution.
+The runner reads `data` and writes `outputs`. It verifies that the regenerated
+33-reference feature matrix equals the archived matrix. Use `--step
+quantification`, `pca`, `mca`, or `raw_mca` for one stage. Plots and console messages
+are English by default. Add `--language both` for optional Chinese plots; these
+require a supported CJK font.
 
-## Checked numerical results
+The scripts can also run individually. Paths are relative to their directory,
+rather than to the author's Desktop. `export_readable_data.py` regenerates the
+English reading tables from the existing translations and feature codes without
+launching the application.
 
-- Quantification: 33 reference fibers and 16 coded features; all 528 feature values
-  match the paper's supplementary matrix.
-- PCA: 43.8% cumulative variance in the first two components; 57.4% in the first three.
-- Global MCA: 38.1% raw inertia in the first two dimensions; after Benzécri correction,
-  86.4% in the first two and 94.2% in the first three.
-- Local paper MCA: nine references and 20 features, with 97.1% corrected inertia in
-  the first two dimensions.
+## Read the data in English
 
-The paper's local analysis uses all 20 features. The desktop application's local
-model applies its own variance screening and retains 11. These configurations are
-documented separately in the manuscript. Candidate distances are computed in three
-dimensions; plots display two. Reference reprojection and software regression
-checks do not establish identification accuracy for independent paper samples.
+| File in `03_Analysis/data` | Purpose |
+| --- | --- |
+| `reference_descriptions_en.csv` | English display descriptions, dimensions, scientific names, and classes for 33 references. |
+| `reference_features_en.csv` | The 33 × 16 feature codes with English labels and reference names. |
+| `diagnostic_features_en.csv` | Four diagnostic associated-cell features for nine local references. |
+| `feature_dictionary.csv` | English feature identifiers, original source-column keys, and allowed codes. |
+| `fiber_name_mapping.csv` | English/scientific names, original Chinese keys, and English image filenames. |
+| `source_descriptions_zh.xlsx` | Preserved Chinese descriptions used by the regular-expression rules. |
+| `coded_features.xlsx` | Preserved coded matrix with the original column keys used by analysis scripts. |
 
-## Citation and materials
+English descriptions are the application's existing display translations. They
+are reading aids, not replacement inputs to the Chinese regular expressions.
+The workbooks and Chinese mapping keys are intentionally preserved: translating
+matching strings would change computational inputs. All 528 feature codes and
+all 36 diagnostic codes in the English tables match the preserved matrices.
 
-Reference descriptions and micrographs derive from Yi (2022), *Microscopic Atlas
-of Plant Fibers of Ancient Chinese Paper and Traditional Handmade Paper*.
-The author has confirmed permission to publish the included reference photographs
-and descriptions with this project. Third-party materials retain their applicable
-rights. Copyright (C) 2026 Linfeng Li. All rights reserved. Public availability does
-not grant additional permission to modify or redistribute the software, code,
-data, photographs, or descriptions.
+## Checked results and scope
 
-## Versioned archive and citation
+- PCA: 43.8% cumulative variance in the first two components and 57.4% in the first three.
+- Global MCA: 38.1% raw inertia in the first two dimensions; 86.4% corrected inertia in the first two and 94.2% in the first three.
+- Local paper MCA: nine references and 20 features; 97.1% corrected inertia in the first two dimensions.
 
-The source code, reference resources, paper-analysis scripts, and Windows
-executable for **v8-2026-11-28** are archived in
-[Zenodo](https://doi.org/10.5281/zenodo.24630085).
-The source archive corresponds to release commit
-`166a3ce72af86187cb44329c5bde0be95430d338`; later README and citation updates do
-not change the archived software or numerical results.
+The paper's local analysis uses all 20 features. The application's local model
+screens its input and retains 11. Candidate distances use three dimensions, while
+plots display two. Reference reprojection and software examples do not establish
+identification accuracy for independent paper samples.
 
-Please cite the specific archived version used:
+The English distribution retains the maintenance fix for Level-2 Top-3 fields in
+batch-history Excel export. Reprojection, bilingual interface, image-resource,
+PDF/Excel, and analysis checks were repeated after reorganization. These checks
+do not constitute fresh-machine or cross-platform compatibility testing.
 
-> Li, L. (2026). *FiberQuant: Software and analysis code for handmade-paper fiber characterization and two-level assisted identification* (Version v8-2026-11-28) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24630085
+## Citation and version history
+
+Please cite the archived version used:
+
+> Li, L. (2026). *FiberQuant: Software and analysis code for handmade-paper fiber characterization and two-level assisted identification* (Version v8-2026-11-28-en) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24630709
 
 Software author: Linfeng Li. Acknowledgments: Xiaohui Yi, Yiming Yang, and Bin Han.
 
-The DOI for all archived versions is
+The [earlier distribution](https://doi.org/10.5281/zenodo.24630085) remains
+available for traceability. The DOI for all versions is
 [10.5281/zenodo.24630084](https://doi.org/10.5281/zenodo.24630084).
-Use the version DOI above when reproducing the paper's materials.
+
+## Materials and rights
+
+Reference descriptions and micrographs derive from Yi (2022), *Microscopic Atlas
+of Plant Fibers of Ancient Chinese Paper and Traditional Handmade Paper*.
+The depositor has confirmed permission to publish the included photographs and
+descriptions. Third-party materials retain their applicable rights.
+
+Copyright (C) 2026 Linfeng Li. All rights reserved. Public availability does not
+grant additional permission to modify or redistribute the software, code, data,
+photographs, or descriptions.

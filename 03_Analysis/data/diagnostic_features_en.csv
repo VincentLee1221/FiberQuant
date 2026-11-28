@@ -1,0 +1,10 @@
+fiber_name,scientific_name,fiber_class,sclereids,reticulate_walled_cells,wood_rays,epidermal_cells
+Moso Bamboo,Phyllostachys edulis,Bamboo,1,1,0,1
+Pleioblastus amarus,Pleioblastus amarus,Bamboo,1,1,0,0
+Bambusa emeiensis,Bambusa emeiensis,Bamboo,0,1,0,0
+Rice Straw,Oryza sativa,Grass,0,0,0,1
+Wheat Straw,Triticum aestivum,Grass,0,0,0,1
+Eulaliopsis binata,Eulaliopsis binata,Grass,0,0,0,1
+Reed,Phragmites australis,Grass,0,0,0,1
+Poplar,Populus sp.,Wood pulp,0,0,1,0
+Eucalyptus,Eucalyptus sp.,Wood pulp,0,0,1,0

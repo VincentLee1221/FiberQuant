@@ -1,0 +1,17 @@
+feature,source_column_zh,allowed_codes
+red_purple,颜色_红紫系,0/1
+yellow_brown,颜色_黄棕系,0/1
+blue_violet,颜色_蓝紫系,0/1
+width_variation,形态_粗细不均度,0/1/2
+cross_marking_prominence,表面_横节明显度,0/1/2
+lumen_prominence,细胞腔_明显度,0/1/2
+pointed_ends,端部_尖锐,0/1
+blunt_ends,端部_钝圆,0/1
+branched_ends,端部_分枝,0/1
+pit_prominence,纹孔_明显度,0/1/2
+fibrillation,分丝帚化_程度,0/1/2
+bulbous_swelling,球状膨大_有无,0/1
+calcium_oxalate,非细胞类杂质_草酸钙,0/1
+vessels,特征细胞_导管,0/1
+sieve_tubes,特征细胞_筛管,0/1
+translucent_membrane_prominence,胶质膜_明显度,0/1/2

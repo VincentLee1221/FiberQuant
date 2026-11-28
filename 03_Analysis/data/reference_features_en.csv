@@ -1,0 +1,34 @@
+fiber_name,scientific_name,fiber_class,red_purple,yellow_brown,blue_violet,width_variation,cross_marking_prominence,lumen_prominence,pointed_ends,blunt_ends,branched_ends,pit_prominence,fibrillation,bulbous_swelling,calcium_oxalate,vessels,sieve_tubes,translucent_membrane_prominence
+Ramie,Boehmeria nivea,Bast (hemp/ramie),1,1,1,2,2,1,1,1,1,0,2,0,0,0,0,0
+Hemp,Cannabis sativa,Bast (hemp/ramie),1,1,1,2,2,1,1,1,0,0,2,0,0,0,0,0
+Flax,Linum usitatissimum,Bast (hemp/ramie),1,1,1,0,2,2,1,1,0,0,1,0,0,0,0,0
+Kenaf,Hibiscus cannabinus,Bast (hemp/ramie),1,1,1,1,2,2,1,1,0,0,0,0,0,0,0,0
+Jute,Corchorus capsularis,Bast (hemp/ramie),0,1,1,1,2,2,1,0,0,0,0,0,0,0,0,0
+Cotton Rose,Hibiscus mutabilis,Bast (hemp/ramie),1,1,0,2,1,2,1,0,0,0,1,0,0,0,0,1
+Paper Mulberry (Gou),Broussonetia papyrifera,Mulberry/Pteroceltis,1,1,1,1,2,1,1,1,1,1,0,0,1,0,1,2
+Paper Mulberry (Chu),Broussonetia kazinoki,Mulberry/Pteroceltis,1,1,1,0,1,1,1,1,1,0,0,0,1,0,1,1
+Mulberry,Morus alba,Mulberry/Pteroceltis,1,1,1,0,1,0,1,1,1,1,0,0,1,0,1,2
+Pteroceltis,Pteroceltis tatarinowii,Mulberry/Pteroceltis,1,0,1,0,2,2,1,1,1,1,0,0,1,0,1,1
+Edgeworthia chrysantha,Edgeworthia chrysantha,Daphne bark,1,1,1,1,2,2,1,0,1,1,0,1,1,0,1,1
+Yunnan Edgeworthia,Edgeworthia gardneri,Daphne bark,1,1,1,2,2,2,1,0,1,1,0,1,1,0,1,1
+Aquilaria sinensis,Aquilaria sinensis,Daphne bark,0,1,1,2,2,2,1,1,1,1,0,1,0,0,1,0
+Wikstroemia delavayi,Wikstroemia delavayi,Daphne bark,1,1,1,1,2,2,1,1,1,0,0,1,0,0,1,0
+Wikstroemia lanceolata,Wikstroemia lanceolata,Daphne bark,1,1,1,1,2,1,1,1,0,1,0,0,1,0,1,0
+Diplomorpha sikokiana,Wikstroemia sikokiana,Daphne bark,1,1,1,1,2,2,1,1,1,1,0,0,0,0,1,0
+Daphne papyracea,Daphne papyracea,Daphne bark,1,1,1,1,2,2,1,1,1,1,0,1,0,0,1,0
+Daphne longilobata,Daphne longilobata,Daphne bark,1,1,1,1,2,2,1,0,1,1,0,1,0,0,1,0
+Stellera chamaejasme,Stellera chamaejasme,Daphne bark,1,1,1,2,2,2,1,1,1,1,0,0,0,0,1,0
+Wisteria,Wisteria sinensis,Vine bark,1,1,1,0,2,1,1,1,0,0,0,0,0,0,0,1
+Kudzu,Pueraria montana,Vine bark,1,0,1,0,2,1,1,1,0,1,0,0,1,0,1,2
+Moso Bamboo,Phyllostachys edulis,Bamboo,1,1,1,0,1,2,1,1,0,2,0,0,0,1,0,0
+Pleioblastus amarus,Pleioblastus amarus,Bamboo,1,1,1,0,1,2,1,1,0,2,0,0,0,1,0,0
+Bambusa emeiensis,Bambusa emeiensis,Bamboo,1,1,1,1,1,2,1,1,0,2,0,0,0,1,0,0
+Rice Straw,Oryza sativa,Grass,1,1,1,0,1,0,1,0,0,2,0,0,0,1,0,0
+Wheat Straw,Triticum aestivum,Grass,1,0,1,0,2,2,1,1,0,1,0,0,0,1,0,0
+Eulaliopsis binata,Eulaliopsis binata,Grass,1,1,1,0,2,0,1,0,0,1,0,0,0,1,0,0
+Reed,Phragmites australis,Grass,1,1,1,0,1,1,1,0,0,1,0,0,0,1,0,0
+Manila Hemp (Abaca),Musa textilis,Leaf-fiber & seed-hair,1,1,1,0,1,2,1,0,0,1,1,0,0,0,0,0
+Pineapple Leaf,Ananas comosus,Leaf-fiber & seed-hair,1,0,1,0,1,1,1,1,0,1,0,0,0,1,0,1
+Cotton,Gossypium sp.,Leaf-fiber & seed-hair,1,0,0,1,0,2,0,0,0,0,1,0,0,0,0,0
+Poplar,Populus sp.,Wood pulp,0,0,1,0,1,2,1,0,0,2,0,0,0,1,0,0
+Eucalyptus,Eucalyptus sp.,Wood pulp,1,0,1,0,1,1,1,1,0,2,0,0,0,1,0,0
