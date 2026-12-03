@@ -9,8 +9,8 @@ input data used for regular-expression quantification, PCA, and MCA in the paper
 
 ## Download the application
 
-Download [FiberQuant.exe](https://github.com/VincentLee1221/FiberQuant/releases/download/v8-2026-11-28-en/FiberQuant.exe)
-from the [English-distribution release](https://github.com/VincentLee1221/FiberQuant/releases/tag/v8-2026-11-28-en).
+Download [FiberQuant.exe](https://github.com/VincentLee1221/FiberQuant/releases/download/v8-2026-12-03-datafix/FiberQuant.exe)
+from the [current distribution](https://github.com/VincentLee1221/FiberQuant/releases/tag/v8-2026-12-03-datafix).
 The executable and source archive are also available from
 [Zenodo](https://doi.org/10.5281/zenodo.24630709).
 
@@ -110,9 +110,17 @@ do not constitute fresh-machine or cross-platform compatibility testing.
 
 ## Citation and version history
 
+### Reference-data correction 2026-12-03
+
+In `03_Analysis/data/source_descriptions_zh.xlsx`, the maximum and minimum
+widths of the non-widened end region of Japanese gampi were corrected to
+23.6 and 8.6 micrometres, respectively. These two dimensions are not inputs
+to the feature-coding rules. The 33 x 16 coded matrix, analysis scripts,
+application source, micrographs, and Windows executable are unchanged.
+
 Please cite the archived version used:
 
-> Li, L. (2026). *FiberQuant: Software and analysis code for handmade-paper fiber characterization and two-level assisted identification* (Version v8-2026-11-28-en) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24630709
+> Li, L. (2026). *FiberQuant: Software and analysis code for handmade-paper fiber characterization and two-level assisted identification* (Version v8-2026-12-03-datafix) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24630709
 
 Software author: Linfeng Li. Acknowledgments: Xiaohui Yi, Yiming Yang, and Bin Han.
 
